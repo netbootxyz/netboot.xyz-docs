@@ -1,5 +1,7 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Link from '@docusaurus/Link';
+import Heading from '@theme/Heading';
 import DownloadSection from '../components/DownloadSection';
 import styles from './downloads.module.css';
 
@@ -214,7 +216,7 @@ export default function Downloads() {
       <div className={styles.downloadsPage}>
         <div className="container">
           <header className={styles.pageHeader}>
-            <h1>Bootloader Downloads</h1>
+            <Heading as="h1">Bootloader Downloads</Heading>
             <p className={styles.pageDescription}>
               Download the latest rolling releases of netboot.xyz bootloaders.
               These are generated as updates occur and are the most up to date.
@@ -224,13 +226,13 @@ export default function Downloads() {
             <div className={styles.infoBox}>
               <p>
                 Looking for release versions? Download them from{' '}
-                <a
+                <Link
                   href="https://github.com/netbootxyz/netboot.xyz/releases"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   GitHub Releases
-                </a>
+                </Link>
               </p>
             </div>
           </header>
@@ -274,24 +276,24 @@ export default function Downloads() {
           />
 
           <div className={styles.checksumsSection}>
-            <h3>🔐 Verification & Security</h3>
+            <Heading as="h3">🔐 Verification & Security</Heading>
             <p>
               SHA256 checksums are generated during each build and are available{' '}
-              <a
+              <Link
                 href="https://boot.netboot.xyz/ipxe/netboot.xyz-sha256-checksums.txt"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 here
-              </a>
+              </Link>
               . You can also view the embedded scripts{' '}
-              <a
+              <Link
                 href="https://github.com/netbootxyz/netboot.xyz/tree/master/roles/netbootxyz/templates/disks"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 on GitHub
-              </a>
+              </Link>
               .
             </p>
           </div>

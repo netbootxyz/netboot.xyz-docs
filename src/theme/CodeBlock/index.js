@@ -3,7 +3,7 @@ import CodeBlock from '@theme-original/CodeBlock';
 import {translate} from '@docusaurus/Translate';
 
 // Helper function to extract text from React children
-const getTextContent = (children) => {
+const getTextContent = children => {
   if (typeof children === 'string') {
     return children;
   }

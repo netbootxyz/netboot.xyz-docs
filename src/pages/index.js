@@ -1,5 +1,6 @@
 import React from 'react';
 import Layout from '@theme/Layout';
+import Heading from '@theme/Heading';
 import Link from '@docusaurus/Link';
 import BootMenu from '../components/BootMenu';
 import StructuredData from '../components/StructuredData';
@@ -66,11 +67,11 @@ function Hero() {
           <span className={styles.badgeDot} />
           Open source · iPXE bootloader
         </div>
-        <h1 className={styles.heroTitle}>
+        <Heading as="h1" className={styles.heroTitle}>
           Your favorite operating systems,
           <br />
           <span className={styles.accent}>in one place.</span>
-        </h1>
+        </Heading>
         <p className={styles.heroLede}>
           netboot.xyz is a small iPXE bootloader that opens to a menu of network
           installers, live distros, and rescue tools — fetched from upstream
@@ -137,7 +138,9 @@ function Features() {
 function QuickStart() {
   return (
     <section className={`${styles.section} ${styles.quickStart}`}>
-      <h2 className={styles.h2}>Quick start</h2>
+      <Heading as="h2" className={styles.h2}>
+        Quick start
+      </Heading>
       <div className={styles.steps}>
         {QUICK_START.map(s => (
           <div key={s.n}>
@@ -157,7 +160,9 @@ function DownloadsBand() {
     <section className={`${styles.section} ${styles.downloads}`}>
       <div className={styles.downloadCard}>
         <div>
-          <h2 className={styles.downloadTitle}>Get netboot.xyz</h2>
+          <Heading as="h2" className={styles.downloadTitle}>
+            Get netboot.xyz
+          </Heading>
           <p className={styles.downloadBody}>
             ISO, USB image, and PXE/TFTP and EFI builds for x86_64 and arm64.
             Each release is published on GitHub with checksums.
