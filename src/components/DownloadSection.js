@@ -1,5 +1,6 @@
 import React, {useState} from 'react';
 import clsx from 'clsx';
+import Heading from '@theme/Heading';
 import DownloadCard from './DownloadCard';
 import styles from './DownloadSection.module.css';
 import PropTypes from 'prop-types';
@@ -28,7 +29,9 @@ const DownloadSection = ({
         )}
         onClick={toggleExpanded}
       >
-        <h3 className={styles.sectionTitle}>{title}</h3>
+        <Heading as="h3" className={styles.sectionTitle}>
+          {title}
+        </Heading>
         {description && (
           <p className={styles.sectionDescription}>{description}</p>
         )}

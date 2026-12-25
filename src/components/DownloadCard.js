@@ -1,6 +1,8 @@
 import React from 'react';
 import PropTypes from 'prop-types';
 import clsx from 'clsx';
+import Link from '@docusaurus/Link';
+import Heading from '@theme/Heading';
 import styles from './DownloadCard.module.css';
 
 const DownloadCard = ({
@@ -21,13 +23,15 @@ const DownloadCard = ({
 
       <div className={styles.cardHeader}>
         {icon && <div className={styles.icon}>{icon}</div>}
-        <h3 className={styles.title}>{title}</h3>
+        <Heading as="h3" className={styles.title}>
+          {title}
+        </Heading>
         <span className={styles.type}>{type}</span>
       </div>
 
       <p className={styles.description}>{description}</p>
 
-      <a
+      <Link
         className={styles.downloadButton}
         href={url}
         target="_blank"
@@ -38,7 +42,7 @@ const DownloadCard = ({
           <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
         </svg>
         Download
-      </a>
+      </Link>
     </div>
   );
 };
